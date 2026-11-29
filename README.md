@@ -68,12 +68,13 @@ python3 check_relay.py --base-url https://某站域名 --model claude-sonnet-5-5
 - [Prompt Caching 原理与命中排查](docs/prompt-caching.md)：缓存匹配规则、官方费率、最小长度阈值及不命中排查
 - [Claude API Token 计数与上下文预算指南](docs/token-counting.md)：`/v1/messages/count_tokens` 免费预计算、新旧分词器差异、工具/图片/PDF/思考块开销及上下文窗口限制
 - [Claude 模型选型与 Effort 调优指南](docs/model-selection.md)：Haiku / Sonnet / Opus / Fable 5.x 规格与单任务成本对比、`effort` 调优、多模型编排及 Claude Code 配置
+- [Claude Code 省钱设置与上下文控制指南](docs/claude-code-saving-tips.md)：会话清理与压缩、缓存 TTL 控制、`Read` 屏蔽规则与 Hook 日志截断、`effort` 调优及子代理分流配置
 
 ---
 
 ## 三、官方价格参考
 
-对比各渠道价格时，先换算成和官方价的比例，再看缓存。以下为 Anthropic 官方价（美元 / 百万 token，核对于 2026-11-28）：
+对比各渠道价格时，先换算成和官方价的比例，再看缓存。以下为 Anthropic 官方价（美元 / 百万 token，核对于 2026-11-29）：
 
 | 模型 | 输入 | 5 分钟缓存写 | 1 小时缓存写 | 缓存读 | 输出 |
 |---|---|---|---|---|---|
@@ -99,6 +100,7 @@ python3 check_relay.py --base-url https://某站域名 --model claude-sonnet-5-5
 
 ## 更新记录
 
+- 2026-11-29：新增 `docs/claude-code-saving-tips.md` Claude Code 省钱设置与上下文控制指南；核对官方价格与缓存最小长度无变动
 - 2026-11-28：新增 `docs/model-selection.md` 模型选型与 Effort 调优指南；核对官方价格与缓存最小长度无变动
 - 2026-11-27：新增 `docs/token-counting.md` Token 计数与上下文预算指南；核对官方价格与缓存最小长度无变动
 - 2026-11-26：新增 `docs/claude-code-gateway.md` Claude Code 自定义网关配置与报错排查文档；核对官方价格与缓存最小长度无变动
