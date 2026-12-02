@@ -71,12 +71,13 @@ python3 check_relay.py --base-url https://某站域名 --model claude-sonnet-5-5
 - [Claude Code 省钱设置与上下文控制指南](docs/claude-code-saving-tips.md)：会话清理与压缩、缓存 TTL 控制、`Read` 屏蔽规则与 Hook 日志截断、`effort` 调优及子代理分流配置
 - [Claude API 模型核验指南：能验证什么、不能验证什么](docs/api-authenticity.md)：响应体 `model` 字段、HTTP 响应头、`thinking`/`tool_choice` 400 边界探测、分词器校准与 `signature` 校验边界
 - [Claude Code 记忆机制与 CLAUDE.md 指南](docs/claude-code-memory.md)：4 层作用域加载顺序、`.claude/rules/` 按路径规则、`AGENTS.md` 共存配置、Auto Memory 与排障命令
+- [Claude Code Hooks 实战指南](docs/claude-code-hooks.md)：34 个生命周期事件、5 种处理器类型、退出码 0/1/2 与 JSON 输出规则、`if` 过滤、异步测试及排障命令
 
 ---
 
 ## 三、官方价格参考
 
-对比各渠道价格时，先换算成和官方价的比例，再看缓存。以下为 Anthropic 官方价（美元 / 百万 token，核对于 2026-12-01）：
+对比各渠道价格时，先换算成和官方价的比例，再看缓存。以下为 Anthropic 官方价（美元 / 百万 token，核对于 2026-12-02）：
 
 | 模型 | 输入 | 5 分钟缓存写 | 1 小时缓存写 | 缓存读 | 输出 |
 |---|---|---|---|---|---|
@@ -102,6 +103,7 @@ python3 check_relay.py --base-url https://某站域名 --model claude-sonnet-5-5
 
 ## 更新记录
 
+- 2026-12-02：新增 `docs/claude-code-hooks.md` Claude Code Hooks 实战指南；核对官方价格与缓存最小长度无变动
 - 2026-12-01：新增 `docs/claude-code-memory.md` Claude Code 记忆机制与 CLAUDE.md 指南；核对官方价格与缓存最小长度无变动
 - 2026-11-30：新增 `docs/api-authenticity.md` Claude API 模型核验指南；核对官方价格与缓存最小长度无变动
 - 2026-11-29：新增 `docs/claude-code-saving-tips.md` Claude Code 省钱设置与上下文控制指南；核对官方价格与缓存最小长度无变动
