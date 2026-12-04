@@ -73,12 +73,13 @@ python3 check_relay.py --base-url https://某站域名 --model claude-sonnet-5-5
 - [Claude Code 记忆机制与 CLAUDE.md 指南](docs/claude-code-memory.md)：4 层作用域加载顺序、`.claude/rules/` 按路径规则、`AGENTS.md` 共存配置、Auto Memory 与排障命令
 - [Claude Code Hooks 实战指南](docs/claude-code-hooks.md)：34 个生命周期事件、5 种处理器类型、退出码 0/1/2 与 JSON 输出规则、`if` 过滤、异步测试及排障命令
 - [Claude Code 权限模式与细粒度规则指南](docs/claude-code-permissions.md)：6 种权限模式对比与启动优先级、`deny`/`ask`/`allow` 规则语法与路径锚点、配置模板及 5 个隐形坑排查
+- [Claude Code Subagents 实战指南](docs/claude-code-subagents.md)：内置子代理差异、5 层作用域优先级、模型路由 40 倍降本配置、实战模板及 5 个高频配置坑排查
 
 ---
 
 ## 三、官方价格参考
 
-对比各渠道价格时，先换算成和官方价的比例，再看缓存。以下为 Anthropic 官方价（美元 / 百万 token，核对于 2026-12-03）：
+对比各渠道价格时，先换算成和官方价的比例，再看缓存。以下为 Anthropic 官方价（美元 / 百万 token，核对于 2026-12-04）：
 
 | 模型 | 输入 | 5 分钟缓存写 | 1 小时缓存写 | 缓存读 | 输出 |
 |---|---|---|---|---|---|
@@ -104,6 +105,7 @@ python3 check_relay.py --base-url https://某站域名 --model claude-sonnet-5-5
 
 ## 更新记录
 
+- 2026-12-04：新增 `docs/claude-code-subagents.md` Claude Code Subagents 实战指南；核对官方价格与缓存最小长度无变动
 - 2026-12-03：新增 `docs/claude-code-permissions.md` Claude Code 权限模式与细粒度规则指南；核对官方价格与缓存最小长度无变动
 - 2026-12-02：新增 `docs/claude-code-hooks.md` Claude Code Hooks 实战指南；核对官方价格与缓存最小长度无变动
 - 2026-12-01：新增 `docs/claude-code-memory.md` Claude Code 记忆机制与 CLAUDE.md 指南；核对官方价格与缓存最小长度无变动
