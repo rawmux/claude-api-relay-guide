@@ -79,12 +79,13 @@ python3 check_relay.py --base-url https://某站域名 --model claude-sonnet-5-5
 - [Claude Code 无头模式与自动化脚本实战指南](docs/claude-code-headless.md)：`claude -p` 与 `--bare` 隔离、`--json-schema` 与 `stream-json` 解析、无人值守权限与预算上限、多用户缓存优化及 CI 排障
 - [Claude Code 并行会话与 Git Worktree 隔离实战指南](docs/claude-code-worktrees.md)：`--worktree` 启动与清理、4 类隔离检查边界、`.worktreeinclude` 拷贝、`isolation: worktree` 子代理、非 Git `WorktreeCreate` Hook 及高频报错排查
 - [Claude Code Bash 沙箱隔离实战指南](docs/claude-code-sandboxing.md)：权限与 OS 沙箱执行顺序、两类模式与探针自检、文件/网络/凭据保护、`excludedCommands` 边界及高频报错排查
+- [Claude Code 会话恢复、分支与 Checkpoint 回溯实战指南](docs/claude-code-sessions.md)：`--continue`/`--resume`/`--from-pr`、重传参数与权限模式边界、`/branch` 分叉、`/rewind` 撤销能力边界及 JSONL 导出与清理
 
 ---
 
 ## 三、官方价格参考
 
-对比各渠道价格时，先换算成和官方价的比例，再看缓存。以下为 Anthropic 官方价（美元 / 百万 token，核对于 2026-12-12）：
+对比各渠道价格时，先换算成和官方价的比例，再看缓存。以下为 Anthropic 官方价（美元 / 百万 token，核对于 2026-12-13）：
 
 | 模型 | 输入 | 5 分钟缓存写 | 1 小时缓存写 | 缓存读 | 输出 |
 |---|---|---|---|---|---|
@@ -110,6 +111,7 @@ python3 check_relay.py --base-url https://某站域名 --model claude-sonnet-5-5
 
 ## 更新记录
 
+- 2026-12-13：新增 `docs/claude-code-sessions.md` Claude Code 会话恢复、分支与 Checkpoint 回溯实战指南；核对官方价格与缓存最小长度无变动
 - 2026-12-12：新增 `docs/claude-code-sandboxing.md` Claude Code Bash 沙箱隔离实战指南；核对官方价格与缓存最小长度无变动
 - 2026-12-10：新增 `docs/claude-code-worktrees.md` Claude Code 并行会话与 Git Worktree 隔离实战指南；核对官方价格与缓存最小长度无变动
 - 2026-12-08：新增 `docs/claude-code-headless.md` Claude Code 无头模式与自动化脚本实战指南；核对官方价格与缓存最小长度无变动
