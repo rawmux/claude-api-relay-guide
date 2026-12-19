@@ -85,12 +85,13 @@ python3 check_relay.py --base-url https://某站域名 --model claude-sonnet-5-5
 - [Claude Code 配置诊断、性能排障与常见报错实战指南](docs/claude-code-troubleshooting.md)：`/doctor`/`/context` 等内置诊断、`--safe-mode` 与 `CLAUDE_CONFIG_DIR` 二分隔离、2.5GB 内存与自动压缩循环排查、重试与网关超时调优及高频 400/5xx 报错速查
 - [Claude Code 网关协议兼容与企业网络配置指南](docs/claude-code-gateway-protocol.md)：多厂商端点与请求/响应头透传契约、归因块与缓存兼容、beta 字段配对与降级开关、流式四大看门狗超时、代理/CA/mTLS 及 `/v1/models` 发现排查
 - [Claude Code OpenTelemetry 监控、指标事件与审计实战指南](docs/claude-code-monitoring.md)：OTLP/Prometheus 接入与分流、8 大指标与 GenAI Token 口径换算、核心事件关联、Traces Beta 与网关 `traceparent` 透传、`modelPricing` 合同费率及隐私与排障清单
+- [Claude API 批处理（Message Batches API）实战指南](docs/batch-processing.md)：50% 折扣与 Prompt Caching 叠加计费、独立限流与免 Ramp Limit、完整生命周期 `curl`/Python 模板、300K 扩展输出（Beta）及 6 个常见坑排查
 
 ---
 
 ## 三、官方价格参考
 
-对比各渠道价格时，先换算成和官方价的比例，再看缓存。以下为 Anthropic 官方价（美元 / 百万 token，核对于 2026-12-18）：
+对比各渠道价格时，先换算成和官方价的比例，再看缓存。以下为 Anthropic 官方价（美元 / 百万 token，核对于 2026-12-19）：
 
 | 模型 | 输入 | 5 分钟缓存写 | 1 小时缓存写 | 缓存读 | 输出 |
 |---|---|---|---|---|---|
@@ -116,6 +117,7 @@ python3 check_relay.py --base-url https://某站域名 --model claude-sonnet-5-5
 
 ## 更新记录
 
+- 2026-12-19：新增 `docs/batch-processing.md` Claude API 批处理（Message Batches API）实战指南；核对官方价格与缓存最小长度无变动
 - 2026-12-18：新增 `docs/claude-code-monitoring.md` Claude Code OpenTelemetry 监控、指标事件与审计实战指南；核对官方价格与缓存最小长度无变动
 - 2026-12-17：新增 `docs/claude-code-gateway-protocol.md` Claude Code 网关协议兼容与企业网络配置指南；核对官方价格与缓存最小长度无变动
 - 2026-12-16：新增 `docs/claude-code-troubleshooting.md` Claude Code 配置诊断、性能排障与常见报错实战指南；核对官方价格与缓存最小长度无变动
